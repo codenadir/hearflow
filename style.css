@@ -42,3 +42,4 @@ a:hover{opacity:.85}
 .s35{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
 .s36{display:inline-block;padding:15px 26px;border-radius:40px;background:#1b4a8f;color:#fff;font-weight:700;text-decoration:none}
 .s37{display:flex;justify-content:center;padding:32px 24px;background:#02275A}
+@media (max-width:600px){.top{flex-direction:column}.menu,.cta{justify-content:center}}
